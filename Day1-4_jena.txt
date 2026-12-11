@@ -1,0 +1,83 @@
+## Day 1
+- Subnetting 
+- Mastering IPv4
+- Config switches and Routers
+
+## Day 2
+- Active Directory
+- Site-to-Site VPN
+
+## Day 3
+- S3 buckets
+- EC2
+- RDS
+
+## Day 4
+Git/Github
+gh -v
+git config --global user.name "jena"
+git config --global user.email "apostoljena01@gmail.com"
+git config --global init.defaultBranch main
+git config --global core.autocrlf true			
+git config --global core.editor notepad			| instead of vim, we will use notepad
+git config --global pull.rebase false
+git config --global --global --list				| Check all configs
+	git config --global --global --list
+	user.email=apostoljena01@gmail.com
+	user.name=jena
+	init.defaultbranch=main
+	core.autocrlf=true
+	core.editor=notepad
+	pull.rebase=false
+
+#Login to Github
+gh auth login
+gh status			| To check if you're logged in
+
+
+#Create Local Repo
+mkdir jena-31
+cd jena-31
+
+git init
+git add <Filename>		| 	To add  ( add > commit > )
+git rm --cached <filename>		| To undo 
+git commit -m "made a readme file"
+git status		| To verify
+git log --oneline	| To verify 
+git commit --amend -m "gumawa ng readme"		| To amend the file
+git updte-ref -d HEAD
+
+NOTE: Not yet synced to Github
+
+##
+echo API_key=sk-fake-123> .env
+git status			| Verify
+notepad .gitignore		| will prompt a notepad then paste below texts
+		.env
+		__pycache__/
+
+git branch		| Verify
+git switch -c feature/about-page	| Example of creating about-page
+echo secretproject> about.txt
+git add about.txt
+git switch main
+dir
+
+git log --oneline --graph --all
+
+git merge			| merge branch files to main
+
+
+## TOPIC: Ansible/Playbooks and Docker
+
+
+
+
+
+
+
+
+
+
+
